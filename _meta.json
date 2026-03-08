@@ -1,0 +1,12 @@
+{
+  "name": "配置修改标准流程",
+  "slug": "config-standard-flow",
+  "version": "1.0.0",
+  "description": "OpenClaw 配置修改的标准操作流程 - 备份、修改、验证、问题处理四步法",
+  "author": "richardlyx",
+  "homepage": "https://github.com/richardlyx/openclaw-skills",
+  "license": "MIT",
+  "tags": ["config", "workflow", "best-practice", "security"],
+  "createdAt": "2026-03-08T20:03:00.000Z",
+  "updatedAt": "2026-03-08T20:03:00.000Z"
+}
